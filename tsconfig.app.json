@@ -21,7 +21,6 @@
     "noUnusedParameters": true,
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
-
     /* Path alias */
     "paths": {
       "@/*": ["./src/*"]
